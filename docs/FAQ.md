@@ -108,10 +108,10 @@ current paid lease window is 72 hours.
 
 ## How does the paid license work?
 
-The current offer is a USD 79 perpetual Regular license, a USD 59 Founders
-Edition for the first 50 licenses, a seven-day trial, and one active Windows PC
-per paid entitlement. Device transfer is support-driven with a normal seven-day
-cooldown. See the [EULA](../EULA.md).
+Pricing for the perpetual Regular license and the Founders Edition is TBA; the
+Founders Edition is limited to the first 50 licenses. The offer includes a
+seven-day trial and one active Windows PC per paid entitlement. Device transfer
+is support-driven with a normal seven-day cooldown. See the [EULA](../EULA.md).
 
 ## Does buying Whisker give me the source code?
 

@@ -314,8 +314,8 @@ The commercial product offer is:
 
 | Item | Product offer |
 | --- | --- |
-| Regular license | USD 79, perpetual |
-| Founders Edition | USD 59 for the first 50 licenses |
+| Regular license | Price TBA; perpetual |
+| Founders Edition | Price TBA for the first 50 licenses |
 | Trial | 7 days |
 | Active devices | One Windows PC per paid entitlement |
 | Offline paid authorization | 72-hour signed lease |
